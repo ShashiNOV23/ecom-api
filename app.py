@@ -4,7 +4,7 @@ with open('config.yaml') as f:
 from fastapi import FastAPI
 app = FastAPI()
 
-# Fake "database" - list of products
+# Fake "databae" - list of products
 products = [
     {"id": 1, "name": "Shirt", "price": 20},
     {"id": 2, "name": "Pants", "price": 30}
